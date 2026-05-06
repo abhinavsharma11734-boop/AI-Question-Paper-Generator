@@ -1,0 +1,122 @@
+{
+  "id": "17252fa2-2acb-438e-a7e8-380587ea3cf9",
+  "subject": "machine learning",
+  "exam_title": "esse",
+  "institution": "dbuu",
+  "time_limit": 120,
+  "total_marks": 10,
+  "created_at": "2026-05-06T13:10:29.264614",
+  "sections": [
+    {
+      "id": "7df84878-ed35-46ea-ad0e-ce7dd7edbd87",
+      "name": "Section A",
+      "question_type": "MCQ",
+      "num_questions": 10,
+      "marks_per_question": 1,
+      "difficulty": "Easy",
+      "topics": "Linear Regression\nLogistic Regression\nConfusion Matrix",
+      "questions": [
+        {
+          "question": "Which algorithm is mainly used for classification tasks?",
+          "options": [
+            "A) Logistic Regression",
+            "B) Linear Regression",
+            "C) PCA",
+            "D) K-Means"
+          ],
+          "correct_answer": "A) Logistic Regression"
+        },
+        {
+          "question": "What does a confusion matrix evaluate?",
+          "options": [
+            "A) Classification performance",
+            "B) Data cleaning",
+            "C) Feature scaling",
+            "D) Clustering"
+          ],
+          "correct_answer": "A) Classification performance"
+        },
+        {
+          "question": "Which issue occurs when a model memorizes training data?",
+          "options": [
+            "A) Overfitting",
+            "B) Underfitting",
+            "C) Sampling",
+            "D) Tokenization"
+          ],
+          "correct_answer": "A) Overfitting"
+        },
+        {
+          "question": "Which metric measures correctly predicted observations?",
+          "options": [
+            "A) Accuracy",
+            "B) Recall",
+            "C) Precision",
+            "D) F1 Score"
+          ],
+          "correct_answer": "A) Accuracy"
+        },
+        {
+          "question": "Which algorithm is mainly used for classification tasks?",
+          "options": [
+            "A) Logistic Regression",
+            "B) Linear Regression",
+            "C) PCA",
+            "D) K-Means"
+          ],
+          "correct_answer": "A) Logistic Regression"
+        },
+        {
+          "question": "What does a confusion matrix evaluate?",
+          "options": [
+            "A) Classification performance",
+            "B) Data cleaning",
+            "C) Feature scaling",
+            "D) Clustering"
+          ],
+          "correct_answer": "A) Classification performance"
+        },
+        {
+          "question": "Which issue occurs when a model memorizes training data?",
+          "options": [
+            "A) Overfitting",
+            "B) Underfitting",
+            "C) Sampling",
+            "D) Tokenization"
+          ],
+          "correct_answer": "A) Overfitting"
+        },
+        {
+          "question": "Which metric measures correctly predicted observations?",
+          "options": [
+            "A) Accuracy",
+            "B) Recall",
+            "C) Precision",
+            "D) F1 Score"
+          ],
+          "correct_answer": "A) Accuracy"
+        },
+        {
+          "question": "Which algorithm is mainly used for classification tasks?",
+          "options": [
+            "A) Logistic Regression",
+            "B) Linear Regression",
+            "C) PCA",
+            "D) K-Means"
+          ],
+          "correct_answer": "A) Logistic Regression"
+        },
+        {
+          "question": "What does a confusion matrix evaluate?",
+          "options": [
+            "A) Classification performance",
+            "B) Data cleaning",
+            "C) Feature scaling",
+            "D) Clustering"
+          ],
+          "correct_answer": "A) Classification performance"
+        }
+      ]
+    }
+  ]
+}

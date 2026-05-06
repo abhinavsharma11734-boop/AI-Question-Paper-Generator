@@ -1,0 +1,198 @@
+{
+  "id": "20d72893-22d1-4e47-823e-e4cc29134cfd",
+  "subject": "Machine Learning",
+  "exam_title": "End Semester Examination",
+  "institution": "Dev Bhoomi Uttarakhand University",
+  "time_limit": 60,
+  "total_marks": 35,
+  "created_at": "2026-05-06T12:52:58.005475",
+  "sections": [
+    {
+      "id": "14d9ca13-a341-4ee7-a243-7809d29c8293",
+      "name": "Section A",
+      "question_type": "MCQ",
+      "num_questions": 10,
+      "marks_per_question": 1,
+      "difficulty": "Easy",
+      "topics": "Machine Learning basics,\nTypes of Machine Learning,\nSupervised Learning,\nUnsupervised Learning,\nReinforcement Learning,\nLinear Regression,\nLogistic Regression,\nConfusion Matrix,\nTraining and Testing Data,\nOverfitting and Underfitting,\nAccuracy,\nPrecision and Recall,\nDecision Tree,\nRandom Forest,\nK-Nearest Neighbors (KNN)",
+      "questions": [
+        {
+          "question": "What is Machine Learning basics?",
+          "options": [
+            "A) Definition of Machine Learning basics",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Machine Learning basics",
+          "explanation": "Machine Learning basics is an important concept."
+        },
+        {
+          "question": "What is Types of Machine Learning?",
+          "options": [
+            "A) Definition of Types of Machine Learning",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Types of Machine Learning",
+          "explanation": "Types of Machine Learning is an important concept."
+        },
+        {
+          "question": "What is Supervised Learning?",
+          "options": [
+            "A) Definition of Supervised Learning",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Supervised Learning",
+          "explanation": "Supervised Learning is an important concept."
+        },
+        {
+          "question": "What is Unsupervised Learning?",
+          "options": [
+            "A) Definition of Unsupervised Learning",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Unsupervised Learning",
+          "explanation": "Unsupervised Learning is an important concept."
+        },
+        {
+          "question": "What is Reinforcement Learning?",
+          "options": [
+            "A) Definition of Reinforcement Learning",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Reinforcement Learning",
+          "explanation": "Reinforcement Learning is an important concept."
+        },
+        {
+          "question": "What is Linear Regression?",
+          "options": [
+            "A) Definition of Linear Regression",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Linear Regression",
+          "explanation": "Linear Regression is an important concept."
+        },
+        {
+          "question": "What is Logistic Regression?",
+          "options": [
+            "A) Definition of Logistic Regression",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Logistic Regression",
+          "explanation": "Logistic Regression is an important concept."
+        },
+        {
+          "question": "What is Confusion Matrix?",
+          "options": [
+            "A) Definition of Confusion Matrix",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Confusion Matrix",
+          "explanation": "Confusion Matrix is an important concept."
+        },
+        {
+          "question": "What is Training and Testing Data?",
+          "options": [
+            "A) Definition of Training and Testing Data",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Training and Testing Data",
+          "explanation": "Training and Testing Data is an important concept."
+        },
+        {
+          "question": "What is Overfitting and Underfitting?",
+          "options": [
+            "A) Definition of Overfitting and Underfitting",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Overfitting and Underfitting",
+          "explanation": "Overfitting and Underfitting is an important concept."
+        }
+      ]
+    },
+    {
+      "id": "9c235f8d-daf2-4311-880d-ca548d4d51aa",
+      "name": "Section B",
+      "question_type": "MCQ",
+      "num_questions": 5,
+      "marks_per_question": 5,
+      "difficulty": "Medium",
+      "topics": "Linear Regression,\nLogistic Regression,\nConfusion Matrix,\nDecision Tree Algorithm,\nRandom Forest Algorithm,\nSupport Vector Machine (SVM),\nNaive Bayes,\nFeature Engineering,\nCross Validation,\nGradient Descent,\nBias vs Variance,\nClustering in Machine Learning,\nK-Means Clustering,\nEvaluation Metrics,\nROC Curve and AUC",
+      "questions": [
+        {
+          "question": "What is Linear Regression?",
+          "options": [
+            "A) Definition of Linear Regression",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Linear Regression",
+          "explanation": "Linear Regression is an important concept."
+        },
+        {
+          "question": "What is Logistic Regression?",
+          "options": [
+            "A) Definition of Logistic Regression",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Logistic Regression",
+          "explanation": "Logistic Regression is an important concept."
+        },
+        {
+          "question": "What is Confusion Matrix?",
+          "options": [
+            "A) Definition of Confusion Matrix",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Confusion Matrix",
+          "explanation": "Confusion Matrix is an important concept."
+        },
+        {
+          "question": "What is Decision Tree Algorithm?",
+          "options": [
+            "A) Definition of Decision Tree Algorithm",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Decision Tree Algorithm",
+          "explanation": "Decision Tree Algorithm is an important concept."
+        },
+        {
+          "question": "What is Random Forest Algorithm?",
+          "options": [
+            "A) Definition of Random Forest Algorithm",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of Random Forest Algorithm",
+          "explanation": "Random Forest Algorithm is an important concept."
+        }
+      ]
+    }
+  ]
+}

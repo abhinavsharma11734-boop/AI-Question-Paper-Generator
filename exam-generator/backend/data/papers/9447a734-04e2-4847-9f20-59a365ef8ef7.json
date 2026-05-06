@@ -1,0 +1,46 @@
+{
+  "id": "9447a734-04e2-4847-9f20-59a365ef8ef7",
+  "subject": "DBMS",
+  "exam_title": "Test Paper",
+  "institution": "",
+  "time_limit": 30,
+  "total_marks": 6,
+  "created_at": "2026-05-05T14:22:15.894915",
+  "sections": [
+    {
+      "id": "sec1",
+      "name": "Section A",
+      "question_type": "MCQ",
+      "num_questions": 2,
+      "marks_per_question": 1,
+      "total_marks": 2,
+      "difficulty": "Easy",
+      "topics": "SQL joins, normalization",
+      "questions": [
+        {
+          "question": "[FALLBACK] Which of the following best describes SQL joins?",
+          "options": [
+            "A) Option A \u2014 please regenerate with Ollama running",
+            "B) Option B",
+            "C) Option C",
+            "D) Option D"
+          ],
+          "correct_answer": "A) Option A \u2014 please regenerate with Ollama running",
+          "explanation": "Fallback question. Start Ollama and click Regenerate."
+        },
+        {
+          "question": "[FALLBACK] Which of the following best describes SQL joins?",
+          "options": [
+            "A) Option A \u2014 please regenerate with Ollama running",
+            "B) Option B",
+            "C) Option C",
+            "D) Option D"
+          ],
+          "correct_answer": "A) Option A \u2014 please regenerate with Ollama running",
+          "explanation": "Fallback question. Start Ollama and click Regenerate."
+        }
+      ]
+    }
+  ],
+  "include_answer_key": false
+}

@@ -1,0 +1,114 @@
+{
+  "id": "3fc9505c-e583-46fc-b673-8f307a17ef22",
+  "subject": "Database Management Systems",
+  "exam_title": "DBMS Mid-Semester Examination",
+  "institution": "Department of Computer Science",
+  "time_limit": 60,
+  "total_marks": 40,
+  "created_at": "2026-05-06T17:34:34.284166",
+  "sections": [
+    {
+      "id": "00697d55-e7d3-4cf0-a475-dbddbec0d7dd",
+      "name": "Section A",
+      "question_type": "MCQ",
+      "num_questions": 5,
+      "marks_per_question": 1,
+      "difficulty": "Easy",
+      "topics": "SQL basics, database concepts, DBMS vs file system, keys in RDBMS",
+      "questions": [
+        {
+          "question": "Which algorithm is mainly used for classification tasks?",
+          "options": [
+            "A) Logistic Regression",
+            "B) Linear Regression",
+            "C) PCA",
+            "D) K-Means"
+          ],
+          "correct_answer": "A) Logistic Regression"
+        },
+        {
+          "question": "What does a confusion matrix evaluate?",
+          "options": [
+            "A) Classification performance",
+            "B) Data cleaning",
+            "C) Feature scaling",
+            "D) Clustering"
+          ],
+          "correct_answer": "A) Classification performance"
+        },
+        {
+          "question": "Which issue occurs when a model memorizes training data?",
+          "options": [
+            "A) Overfitting",
+            "B) Underfitting",
+            "C) Sampling",
+            "D) Tokenization"
+          ],
+          "correct_answer": "A) Overfitting"
+        },
+        {
+          "question": "Which metric measures correctly predicted observations?",
+          "options": [
+            "A) Accuracy",
+            "B) Recall",
+            "C) Precision",
+            "D) F1 Score"
+          ],
+          "correct_answer": "A) Accuracy"
+        },
+        {
+          "question": "Which algorithm is mainly used for classification tasks?",
+          "options": [
+            "A) Logistic Regression",
+            "B) Linear Regression",
+            "C) PCA",
+            "D) K-Means"
+          ],
+          "correct_answer": "A) Logistic Regression"
+        }
+      ]
+    },
+    {
+      "id": "d8474a76-4ee7-4f9b-b0d7-47ea9b3533d2",
+      "name": "Section B",
+      "question_type": "Short Answer",
+      "num_questions": 3,
+      "marks_per_question": 5,
+      "difficulty": "Medium",
+      "topics": "SQL joins, normalization, indexing, transactions, ACID properties",
+      "questions": [
+        {
+          "question": "Explain the concept of SQL joins, normalization, indexing, transactions, ACID properties with suitable examples.",
+          "expected_answer": "SQL joins, normalization, indexing, transactions, ACID properties is an important machine learning concept."
+        },
+        {
+          "question": "Explain the concept of SQL joins, normalization, indexing, transactions, ACID properties with suitable examples.",
+          "expected_answer": "SQL joins, normalization, indexing, transactions, ACID properties is an important machine learning concept."
+        },
+        {
+          "question": "Explain the concept of SQL joins, normalization, indexing, transactions, ACID properties with suitable examples.",
+          "expected_answer": "SQL joins, normalization, indexing, transactions, ACID properties is an important machine learning concept."
+        }
+      ]
+    },
+    {
+      "id": "6cd6f74e-3ced-4186-919a-189b08016b4a",
+      "name": "Section C",
+      "question_type": "Long Answer",
+      "num_questions": 2,
+      "marks_per_question": 10,
+      "difficulty": "Hard",
+      "topics": "Database design, ER to relational mapping, query optimization, concurrency control",
+      "questions": [
+        {
+          "question": "Discuss Database design, ER to relational mapping, query optimization, concurrency control in detail along with its applications.",
+          "expected_answer": "Detailed explanation of Database design, ER to relational mapping, query optimization, concurrency control."
+        },
+        {
+          "question": "Discuss Database design, ER to relational mapping, query optimization, concurrency control in detail along with its applications.",
+          "expected_answer": "Detailed explanation of Database design, ER to relational mapping, query optimization, concurrency control."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "2b772327-08aa-4ce1-97eb-1e2bcf010461",
+  "subject": "",
+  "exam_title": "",
+  "institution": "",
+  "time_limit": 60,
+  "total_marks": 5,
+  "created_at": "2026-05-06T12:49:09.351600",
+  "sections": [
+    {
+      "id": "009fd148-d5da-4867-a2e3-299361782a0b",
+      "name": "Section A",
+      "question_type": "MCQ",
+      "num_questions": 5,
+      "marks_per_question": 1,
+      "difficulty": "Easy",
+      "topics": "sql join",
+      "questions": [
+        {
+          "question": "What is sql join?",
+          "options": [
+            "A) Definition of sql join",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of sql join",
+          "explanation": "sql join is an important concept."
+        },
+        {
+          "question": "What is sql join?",
+          "options": [
+            "A) Definition of sql join",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of sql join",
+          "explanation": "sql join is an important concept."
+        },
+        {
+          "question": "What is sql join?",
+          "options": [
+            "A) Definition of sql join",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of sql join",
+          "explanation": "sql join is an important concept."
+        },
+        {
+          "question": "What is sql join?",
+          "options": [
+            "A) Definition of sql join",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of sql join",
+          "explanation": "sql join is an important concept."
+        },
+        {
+          "question": "What is sql join?",
+          "options": [
+            "A) Definition of sql join",
+            "B) Incorrect option",
+            "C) Unrelated statement",
+            "D) None of the above"
+          ],
+          "correct_answer": "A) Definition of sql join",
+          "explanation": "sql join is an important concept."
+        }
+      ]
+    }
+  ]
+}

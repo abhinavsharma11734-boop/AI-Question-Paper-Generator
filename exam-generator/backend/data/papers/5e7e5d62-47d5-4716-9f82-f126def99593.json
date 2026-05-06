@@ -1,0 +1,113 @@
+{
+  "id": "5e7e5d62-47d5-4716-9f82-f126def99593",
+  "subject": "Operating Systems",
+  "exam_title": "OS Final Exam",
+  "institution": "",
+  "time_limit": 90,
+  "total_marks": 25,
+  "created_at": "2026-05-06T03:22:21.839055",
+  "sections": [
+    {
+      "id": "s1",
+      "name": "Section A",
+      "question_type": "MCQ",
+      "num_questions": 3,
+      "marks_per_question": 1,
+      "total_marks": 3,
+      "difficulty": "Easy",
+      "topics": "process scheduling, memory management",
+      "questions": [
+        {
+          "question": "[FALLBACK] Which of the following best describes process scheduling?",
+          "options": [
+            "A) Option A \u2014 please regenerate with Ollama running",
+            "B) Option B",
+            "C) Option C",
+            "D) Option D"
+          ],
+          "correct_answer": "A) Option A \u2014 please regenerate with Ollama running",
+          "explanation": "Fallback question. Start Ollama and click Regenerate."
+        },
+        {
+          "question": "[FALLBACK] Which of the following best describes process scheduling?",
+          "options": [
+            "A) Option A \u2014 please regenerate with Ollama running",
+            "B) Option B",
+            "C) Option C",
+            "D) Option D"
+          ],
+          "correct_answer": "A) Option A \u2014 please regenerate with Ollama running",
+          "explanation": "Fallback question. Start Ollama and click Regenerate."
+        },
+        {
+          "question": "[FALLBACK] Which of the following best describes process scheduling?",
+          "options": [
+            "A) Option A \u2014 please regenerate with Ollama running",
+            "B) Option B",
+            "C) Option C",
+            "D) Option D"
+          ],
+          "correct_answer": "A) Option A \u2014 please regenerate with Ollama running",
+          "explanation": "Fallback question. Start Ollama and click Regenerate."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Section B",
+      "question_type": "Short Answer",
+      "num_questions": 2,
+      "marks_per_question": 5,
+      "total_marks": 10,
+      "difficulty": "Medium",
+      "topics": "deadlock, paging, virtual memory",
+      "questions": [
+        {
+          "question": "[FALLBACK] Briefly explain the concept of deadlock.",
+          "expected_answer": "Fallback answer. Start Ollama and click Regenerate.",
+          "key_points": [
+            "Key point 1",
+            "Key point 2",
+            "Key point 3"
+          ]
+        },
+        {
+          "question": "[FALLBACK] Briefly explain the concept of deadlock.",
+          "expected_answer": "Fallback answer. Start Ollama and click Regenerate.",
+          "key_points": [
+            "Key point 1",
+            "Key point 2",
+            "Key point 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Section C",
+      "question_type": "Long Answer",
+      "num_questions": 1,
+      "marks_per_question": 10,
+      "total_marks": 10,
+      "difficulty": "Hard",
+      "topics": "file systems, disk scheduling, I/O management",
+      "questions": [
+        {
+          "question": "[FALLBACK] Discuss file systems in detail with suitable examples.",
+          "expected_answer": "Fallback answer. Start Ollama and click Regenerate.",
+          "key_points": [
+            "Point 1",
+            "Point 2",
+            "Point 3",
+            "Point 4"
+          ],
+          "sub_parts": [
+            "(a) Define the concept",
+            "(b) Provide examples"
+          ]
+        }
+      ]
+    }
+  ],
+  "include_answer_key": false
+}

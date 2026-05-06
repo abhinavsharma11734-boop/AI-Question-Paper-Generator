@@ -1,0 +1,188 @@
+{
+  "id": "12215b24-bc4a-4f31-b9d0-7197bdb61035",
+  "subject": "DBMS",
+  "exam_title": "ESE",
+  "institution": "DBUU",
+  "time_limit": 180,
+  "total_marks": 105,
+  "created_at": "2026-05-06T13:16:04.601965",
+  "sections": [
+    {
+      "id": "0a897840-ac75-45c2-9c51-defaf6b99936",
+      "name": "Section A",
+      "question_type": "MCQ",
+      "num_questions": 10,
+      "marks_per_question": 2,
+      "difficulty": "Easy",
+      "topics": "DBMS Basics\nER Model\nPrimary Key\nForeign Key\nNormalization\nSQL Commands\nJoins\nTransactions\nACID Properties\nIndexes",
+      "questions": [
+        {
+          "question": "Which algorithm is mainly used for classification tasks?",
+          "options": [
+            "A) Logistic Regression",
+            "B) Linear Regression",
+            "C) PCA",
+            "D) K-Means"
+          ],
+          "correct_answer": "A) Logistic Regression"
+        },
+        {
+          "question": "What does a confusion matrix evaluate?",
+          "options": [
+            "A) Classification performance",
+            "B) Data cleaning",
+            "C) Feature scaling",
+            "D) Clustering"
+          ],
+          "correct_answer": "A) Classification performance"
+        },
+        {
+          "question": "Which issue occurs when a model memorizes training data?",
+          "options": [
+            "A) Overfitting",
+            "B) Underfitting",
+            "C) Sampling",
+            "D) Tokenization"
+          ],
+          "correct_answer": "A) Overfitting"
+        },
+        {
+          "question": "Which metric measures correctly predicted observations?",
+          "options": [
+            "A) Accuracy",
+            "B) Recall",
+            "C) Precision",
+            "D) F1 Score"
+          ],
+          "correct_answer": "A) Accuracy"
+        },
+        {
+          "question": "Which algorithm is mainly used for classification tasks?",
+          "options": [
+            "A) Logistic Regression",
+            "B) Linear Regression",
+            "C) PCA",
+            "D) K-Means"
+          ],
+          "correct_answer": "A) Logistic Regression"
+        },
+        {
+          "question": "What does a confusion matrix evaluate?",
+          "options": [
+            "A) Classification performance",
+            "B) Data cleaning",
+            "C) Feature scaling",
+            "D) Clustering"
+          ],
+          "correct_answer": "A) Classification performance"
+        },
+        {
+          "question": "Which issue occurs when a model memorizes training data?",
+          "options": [
+            "A) Overfitting",
+            "B) Underfitting",
+            "C) Sampling",
+            "D) Tokenization"
+          ],
+          "correct_answer": "A) Overfitting"
+        },
+        {
+          "question": "Which metric measures correctly predicted observations?",
+          "options": [
+            "A) Accuracy",
+            "B) Recall",
+            "C) Precision",
+            "D) F1 Score"
+          ],
+          "correct_answer": "A) Accuracy"
+        },
+        {
+          "question": "Which algorithm is mainly used for classification tasks?",
+          "options": [
+            "A) Logistic Regression",
+            "B) Linear Regression",
+            "C) PCA",
+            "D) K-Means"
+          ],
+          "correct_answer": "A) Logistic Regression"
+        },
+        {
+          "question": "What does a confusion matrix evaluate?",
+          "options": [
+            "A) Classification performance",
+            "B) Data cleaning",
+            "C) Feature scaling",
+            "D) Clustering"
+          ],
+          "correct_answer": "A) Classification performance"
+        }
+      ]
+    },
+    {
+      "id": "51d71527-4f6d-4779-b11d-15276f94b02d",
+      "name": "Section B",
+      "question_type": "Short Answer",
+      "num_questions": 5,
+      "marks_per_question": 5,
+      "difficulty": "Medium",
+      "topics": "Normalization\nSQL Joins\nTransaction Management\nDeadlock\nConcurrency Control\nER Diagram\nRelational Model\nIndexing\nDatabase Security\nViews in SQL",
+      "questions": [
+        {
+          "question": "Explain the concept of Normalization with suitable examples.",
+          "expected_answer": "Normalization is an important machine learning concept."
+        },
+        {
+          "question": "Explain the concept of SQL Joins with suitable examples.",
+          "expected_answer": "SQL Joins is an important machine learning concept."
+        },
+        {
+          "question": "Explain the concept of Transaction Management with suitable examples.",
+          "expected_answer": "Transaction Management is an important machine learning concept."
+        },
+        {
+          "question": "Explain the concept of Deadlock with suitable examples.",
+          "expected_answer": "Deadlock is an important machine learning concept."
+        },
+        {
+          "question": "Explain the concept of Concurrency Control with suitable examples.",
+          "expected_answer": "Concurrency Control is an important machine learning concept."
+        }
+      ]
+    },
+    {
+      "id": "2e5995b7-f323-483f-8093-d3d79a6d32a8",
+      "name": "Section C",
+      "question_type": "Long Answer",
+      "num_questions": 6,
+      "marks_per_question": 10,
+      "difficulty": "Hard",
+      "topics": "Normalization and Functional Dependency\nTransaction Management and ACID Properties\nConcurrency Control Protocols\nDeadlock Handling Techniques\nIndexing and Query Optimization\nDistributed Database System\nDatabase Recovery Techniques\nSQL Query Processing",
+      "questions": [
+        {
+          "question": "Discuss Normalization and Functional Dependency in detail along with its applications.",
+          "expected_answer": "Detailed explanation of Normalization and Functional Dependency."
+        },
+        {
+          "question": "Discuss Transaction Management and ACID Properties in detail along with its applications.",
+          "expected_answer": "Detailed explanation of Transaction Management and ACID Properties."
+        },
+        {
+          "question": "Discuss Concurrency Control Protocols in detail along with its applications.",
+          "expected_answer": "Detailed explanation of Concurrency Control Protocols."
+        },
+        {
+          "question": "Discuss Deadlock Handling Techniques in detail along with its applications.",
+          "expected_answer": "Detailed explanation of Deadlock Handling Techniques."
+        },
+        {
+          "question": "Discuss Indexing and Query Optimization in detail along with its applications.",
+          "expected_answer": "Detailed explanation of Indexing and Query Optimization."
+        },
+        {
+          "question": "Discuss Distributed Database System in detail along with its applications.",
+          "expected_answer": "Detailed explanation of Distributed Database System."
+        }
+      ]
+    }
+  ]
+}
